@@ -1,0 +1,128 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+/* Center Page */
+body {
+    display: grid;
+    place-items: center;
+    background: linear-gradient(135deg, #0f2027, #203a43, #2c5364);
+}
+.header {
+    width: 100%;
+    height: 60px;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    background: linear-gradient(135deg, #0f2027, #203a43, #2c5364);
+}
+.logo{
+    color: #fff;
+}
+
+.navbar a {
+    width:130px;
+    height: 40px;
+    border: 2px solid rgba(255,255,255,0.3);
+    border-radius: 4px;
+    text-decoration: none;
+    color: white;
+    align-items: center;
+    justify-content: center;
+    margin-right: 15px;
+    transition: 0.4s ease;
+}
+
+.navbar a:hover {
+    background: #fff;
+    color:#002029;
+}
+.projects-container {
+    display: flex;
+    justify-content: center;
+    gap: 30px;          /* space between boxes */
+    flex-wrap: wrap;    /* allows wrap on small screens */
+    margin-top: 50px;
+}
+
+.project{
+    margin-top: 50px;
+    height: 500px;
+    width: 600px;
+    border: 1px solid rgba(255,255,255,0.3);
+    border-radius: 12px;
+    display:grid;
+    justify-content: center;
+    align-items: center;
+    background: rgba(255,255,255,0.08);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+    box-shadow: 
+        inset 0 -15px 20px rgba(0, 255, 255, 0.2), /* bottom glow */
+        inset 0 10px 10px rgba(255, 255, 255, 0.1), /* top glow */
+        0 10px 30px rgba(0,0,0,0.4);
+
+    transition: all 0.4s ease;
+    position: relative;
+    overflow: hidden;
+    
+}
+.project:hover{
+    transform: translateY(-12px) scale(1.03);
+    box-shadow: 
+        inset 0 -20px 40px rgba(0, 255, 255, 0.4),
+        inset 0 15px 30px rgba(255, 255, 255, 0.2),
+        0 20px 50px rgba(0, 255, 255, 0.4);
+}
+.project1{
+    color: #e8faff;
+    text-align: center;
+    padding: 30px;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+.project1 big{
+    font-size: 1.4rem;
+    font-weight: bold;
+    letter-spacing: 1px;
+    color: #7df9ff;
+    text-shadow: 0 0 8px rgba(125,249,255,0.6);
+}
+
+.project1 p{
+    margin-top: 15px;
+    line-height: 1.6;
+    font-size: 0.95rem;
+    color: #dffcff;
+}
+button {
+    width: 200px;
+    padding: 10px;
+    background-color: #00303D;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+button:hover {
+    background-color: #005b73;
+}
+#p1link{
+    margin-top: 20px;
+    text-decoration: none;
+    color: #fff;
+}
+.footer {
+    width: 100%;
+    margin-top: 400px;
+    background-color: #002029;
+    color: white;
+    text-align: center;
+    padding: 10px 0;
+    font-size: 0.9rem;
+}
+

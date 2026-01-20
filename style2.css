@@ -1,0 +1,79 @@
+*{
+    margin: 0;
+    padding:0;
+    color: aliceblue;
+    font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif
+}
+body{
+    background: linear-gradient(135deg, #0f2027, #203a43, #2c5364);
+    
+}
+
+.header{
+    height: 60px;
+    display: flex;
+    justify-content:space-around;
+    align-items: center;
+    background: linear-gradient(135deg, #0f2027, #203a43, #2c5364);
+
+}
+.navbar a{
+    width:130px;
+    height: 50px;
+    background: transparent;
+    border: 2px solid rgba(255,255,255,0.3);
+    outline: none;
+    outline: #fff;
+    border-radius: 4px;
+    text-decoration: none;
+    justify-content: space-around;
+    margin-right: 20px;
+    transition:0.5s;
+}
+
+.navbar a:hover{
+background: #fff;
+color:#002029;
+}
+#education{
+    height: 100px;
+    display: grid;
+    place-items: center;
+}
+.mainbox {
+    display: grid;
+    grid-template-columns: 1fr; 
+    gap: 25px;
+    width: 70%;
+    margin: auto;
+}
+.box {
+    padding: 30px;
+    border-radius: 15px;
+    background: rgba(255, 255, 255, 0.08); 
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    color: white;
+    transition: all 0.4s ease;
+    box-shadow: 0 0 10px rgba(0,0,0,0.3);
+}
+.box big {
+    font-size: 1.2rem;
+    font-weight: bold;
+}
+
+.box:hover {
+    transform: scale(1.02);
+    box-shadow: 0 0 15px #00f7ff, 0 0 30px #00f7ff;
+    border-color: #00f7ff;
+}
+.footer {
+    width: 100%;
+    margin-top: 400px;
+    background-color: #002029;
+    color: white;
+    text-align: center;
+    padding: 10px 0;
+    font-size: 0.9rem;
+}
